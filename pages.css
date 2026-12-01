@@ -639,6 +639,7 @@
 .mt-defs{display:grid;gap:10px;margin:10px 0 0}
 .mt-defs dt{font:400 18px/1.2 var(--serif);color:var(--ink)}
 .mt-defs dd{margin:3px 0 0;font-size:13px;line-height:1.5;color:var(--ink-3)}
+.mt-spirit h3{margin-bottom:4px}.mt-spirit p{margin:10px 0 0;max-width:56rem}
 .pcard>p{font-size:14.5px;line-height:1.6;color:var(--ink-2)}
 .mt-priors{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-bottom:clamp(18px,2vw,24px)}
 .mt-prior h3 a{text-decoration:none}
